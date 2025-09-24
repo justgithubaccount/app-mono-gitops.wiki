@@ -1,0 +1,1 @@
+Maybe you could even help me improve and do some PR. It's not that difficult, really. I understand how high the bar is set in IT. I'm sure there's an idiom for that.
